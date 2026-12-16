@@ -90,7 +90,17 @@
     "kci-0087",
     "kci-0088",
     "kci-0089",
-    "kci-0090"
+    "kci-0090",
+    "kci-0091",
+    "kci-0092",
+    "kci-0093",
+    "kci-0094",
+    "kci-0095",
+    "kci-0096",
+    "kci-0097",
+    "kci-0098",
+    "kci-0099",
+    "kci-0100"
   ],
   "unresolved": [
     {
@@ -112,12 +122,24 @@
     {
       "name": "Audiology and Speech Research",
       "reason": "KCI 발행 간기에 존재하지 않거나 중복된 날짜 표기: 01월 31일, 04월 31일, 07월 31일, 10월 31일"
+    },
+    {
+      "name": "수학교육 논문집",
+      "reason": "KCI 연결 오류: ConnectionError"
+    },
+    {
+      "name": "한국가정과교육학회지",
+      "reason": "KCI 연결 오류: ConnectionError"
+    },
+    {
+      "name": "컴퓨터교육학회 논문지",
+      "reason": "KCI 연결 오류: ConnectionError"
     }
   ],
   "updated": 0,
-  "checked": 90,
+  "checked": 100,
   "total": 186,
-  "checked_at": "2026-12-16T11:50:54.577548+00:00",
+  "checked_at": "2026-12-16T11:51:58.365083+00:00",
   "verified_dates": 184,
   "verified_kci_id": 186
 }

@@ -20,7 +20,17 @@
     "kci-0017",
     "kci-0018",
     "kci-0019",
-    "kci-0020"
+    "kci-0020",
+    "kci-0021",
+    "kci-0022",
+    "kci-0023",
+    "kci-0024",
+    "kci-0025",
+    "kci-0026",
+    "kci-0027",
+    "kci-0028",
+    "kci-0029",
+    "kci-0030"
   ],
   "unresolved": [
     {
@@ -70,12 +80,28 @@
     {
       "name": "교과교육학연구",
       "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "통합교육연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "한국언어문화학",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "Journal of Asia Pacific Counseling",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "한국과학교육학회지",
+      "reason": "KCI 연결 오류: SSLError"
     }
   ],
   "updated": 0,
-  "checked": 20,
+  "checked": 30,
   "total": 186,
-  "checked_at": "2026-12-17T06:00:47.883398+00:00",
+  "checked_at": "2026-12-18T05:31:58.138845+00:00",
   "verified_dates": 184,
   "verified_kci_id": 186
 }

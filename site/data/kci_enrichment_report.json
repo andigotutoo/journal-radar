@@ -70,7 +70,17 @@
     "kci-0067",
     "kci-0068",
     "kci-0069",
-    "kci-0070"
+    "kci-0070",
+    "kci-0071",
+    "kci-0072",
+    "kci-0073",
+    "kci-0074",
+    "kci-0075",
+    "kci-0076",
+    "kci-0077",
+    "kci-0078",
+    "kci-0079",
+    "kci-0080"
   ],
   "unresolved": [
     {
@@ -276,12 +286,40 @@
     {
       "name": "직업능력개발연구",
       "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "교육연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "교육과 학습: Global Creative Leader",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "교육문화연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "보완대체의사소통연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "인격교육",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "지체·중복·건강장애연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "사회과교육연구",
+      "reason": "KCI 연결 오류: SSLError"
     }
   ],
   "updated": 0,
-  "checked": 70,
+  "checked": 80,
   "total": 186,
-  "checked_at": "2026-12-21T05:52:54.891121+00:00",
+  "checked_at": "2026-12-21T05:53:15.523064+00:00",
   "verified_dates": 184,
   "verified_kci_id": 186
 }

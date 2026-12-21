@@ -110,7 +110,17 @@
     "kci-0107",
     "kci-0108",
     "kci-0109",
-    "kci-0110"
+    "kci-0110",
+    "kci-0111",
+    "kci-0112",
+    "kci-0113",
+    "kci-0114",
+    "kci-0115",
+    "kci-0116",
+    "kci-0117",
+    "kci-0118",
+    "kci-0119",
+    "kci-0120"
   ],
   "unresolved": [
     {
@@ -444,12 +454,44 @@
     {
       "name": "현장과학교육",
       "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "교양학 연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "성인계속교육연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "교육혁신연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "한국청각언어장애교육연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "Brain, Digital, & Learning",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "에너지기후변화교육",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "핵심역량교육연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "교육과 문화",
+      "reason": "KCI 연결 오류: SSLError"
     }
   ],
   "updated": 0,
-  "checked": 110,
+  "checked": 120,
   "total": 186,
-  "checked_at": "2026-12-21T05:54:43.139317+00:00",
+  "checked_at": "2026-12-21T05:55:09.432823+00:00",
   "verified_dates": 184,
   "verified_kci_id": 186
 }

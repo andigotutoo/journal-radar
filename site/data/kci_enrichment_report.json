@@ -90,7 +90,17 @@
     "kci-0087",
     "kci-0088",
     "kci-0089",
-    "kci-0090"
+    "kci-0090",
+    "kci-0091",
+    "kci-0092",
+    "kci-0093",
+    "kci-0094",
+    "kci-0095",
+    "kci-0096",
+    "kci-0097",
+    "kci-0098",
+    "kci-0099",
+    "kci-0100"
   ],
   "unresolved": [
     {
@@ -360,12 +370,44 @@
     {
       "name": "생물교육",
       "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "Andragogy Today: Interdisciplinary Journal of Adult & Continuing Education (IJACE)",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "초등수학교육",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "Mathematics Education Research and Practice",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "수학교육 논문집",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "한국가정과교육학회지",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "컴퓨터교육학회 논문지",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "한국기술교육학회지",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "영유아교육.보육연구",
+      "reason": "KCI 연결 오류: SSLError"
     }
   ],
   "updated": 0,
-  "checked": 90,
+  "checked": 100,
   "total": 186,
-  "checked_at": "2026-12-21T05:53:46.224366+00:00",
+  "checked_at": "2026-12-21T05:54:14.263536+00:00",
   "verified_dates": 184,
   "verified_kci_id": 186
 }

@@ -60,7 +60,17 @@
     "kci-0057",
     "kci-0058",
     "kci-0059",
-    "kci-0060"
+    "kci-0060",
+    "kci-0061",
+    "kci-0062",
+    "kci-0063",
+    "kci-0064",
+    "kci-0065",
+    "kci-0066",
+    "kci-0067",
+    "kci-0068",
+    "kci-0069",
+    "kci-0070"
   ],
   "unresolved": [
     {
@@ -234,12 +244,44 @@
     {
       "name": "교육공동체연구와실천",
       "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "창의력교육연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "교육과정연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "교육원리연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "아동과 권리",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "미래유아교육학회지",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "상담학연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "평생교육학연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "직업능력개발연구",
+      "reason": "KCI 연결 오류: SSLError"
     }
   ],
   "updated": 0,
-  "checked": 60,
+  "checked": 70,
   "total": 186,
-  "checked_at": "2026-12-21T05:52:28.499012+00:00",
+  "checked_at": "2026-12-21T05:52:54.891121+00:00",
   "verified_dates": 184,
   "verified_kci_id": 186
 }

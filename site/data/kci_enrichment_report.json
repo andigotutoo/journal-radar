@@ -10,7 +10,17 @@
     "kci-0007",
     "kci-0008",
     "kci-0009",
-    "kci-0010"
+    "kci-0010",
+    "kci-0011",
+    "kci-0012",
+    "kci-0013",
+    "kci-0014",
+    "kci-0015",
+    "kci-0016",
+    "kci-0017",
+    "kci-0018",
+    "kci-0019",
+    "kci-0020"
   ],
   "unresolved": [
     {
@@ -28,12 +38,44 @@
     {
       "name": "교육법학연구",
       "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "교육재정경제연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "International Journal of Early Childhood Education",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "한국학교·지역보건교육학회지",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "리터러시 연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "영유아교육과정연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "내러티브와 교육연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "교과교육학연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "인성교육연구",
+      "reason": "KCI 연결 오류: SSLError"
     }
   ],
   "updated": 0,
-  "checked": 10,
+  "checked": 20,
   "total": 186,
-  "checked_at": "2026-12-23T06:10:32.495796+00:00",
+  "checked_at": "2026-12-23T06:10:42.203901+00:00",
   "verified_dates": 184,
   "verified_kci_id": 186
 }

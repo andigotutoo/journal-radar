@@ -30,7 +30,17 @@
     "kci-0027",
     "kci-0028",
     "kci-0029",
-    "kci-0030"
+    "kci-0030",
+    "kci-0031",
+    "kci-0032",
+    "kci-0033",
+    "kci-0034",
+    "kci-0035",
+    "kci-0036",
+    "kci-0037",
+    "kci-0038",
+    "kci-0039",
+    "kci-0040"
   ],
   "unresolved": [
     {
@@ -104,12 +114,48 @@
     {
       "name": "한국과학교육학회지",
       "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "교육철학연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "교육사학연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "농업교육과 인적자원개발",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "언어치료연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "교육평가연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "Communication Sciences and Disorders",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "실과교육연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "홀리스틱융합교육연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "정보교육학회논문지",
+      "reason": "KCI 연결 오류: SSLError"
     }
   ],
   "updated": 0,
-  "checked": 30,
+  "checked": 40,
   "total": 186,
-  "checked_at": "2026-12-24T06:17:40.672933+00:00",
+  "checked_at": "2026-12-24T06:18:10.756233+00:00",
   "verified_dates": 184,
   "verified_kci_id": 186
 }

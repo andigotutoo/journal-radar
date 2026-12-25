@@ -40,7 +40,17 @@
     "kci-0037",
     "kci-0038",
     "kci-0039",
-    "kci-0040"
+    "kci-0040",
+    "kci-0041",
+    "kci-0042",
+    "kci-0043",
+    "kci-0044",
+    "kci-0045",
+    "kci-0046",
+    "kci-0047",
+    "kci-0048",
+    "kci-0049",
+    "kci-0050"
   ],
   "unresolved": [
     {
@@ -150,12 +160,40 @@
     {
       "name": "정보교육학회논문지",
       "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "HRD연구",
+      "reason": "KCI 연결 오류: ReadTimeout"
+    },
+    {
+      "name": "Audiology and Speech Research",
+      "reason": "KCI 발행 간기에 존재하지 않거나 중복된 날짜 표기: 01월 31일, 04월 31일, 07월 31일, 10월 31일"
+    },
+    {
+      "name": "예술심리치료연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "통합교육과정연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "사고와표현",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "한국유아교육연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "The SNU Journal of Education Research",
+      "reason": "KCI 연결 오류: SSLError"
     }
   ],
   "updated": 0,
-  "checked": 40,
+  "checked": 50,
   "total": 186,
-  "checked_at": "2026-12-24T06:18:10.756233+00:00",
+  "checked_at": "2026-12-25T06:18:28.244889+00:00",
   "verified_dates": 184,
   "verified_kci_id": 186
 }

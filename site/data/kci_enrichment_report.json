@@ -50,7 +50,17 @@
     "kci-0047",
     "kci-0048",
     "kci-0049",
-    "kci-0050"
+    "kci-0050",
+    "kci-0051",
+    "kci-0052",
+    "kci-0053",
+    "kci-0054",
+    "kci-0055",
+    "kci-0056",
+    "kci-0057",
+    "kci-0058",
+    "kci-0059",
+    "kci-0060"
   ],
   "unresolved": [
     {
@@ -188,12 +198,44 @@
     {
       "name": "The SNU Journal of Education Research",
       "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "한국초등교육",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "학교와 수업 연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "글로벌교육연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "미래교육연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "경인교육대학교 교육연구원 교육논총",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "통일교육연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "교육공동체연구와실천",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "교육사상연구",
+      "reason": "KCI 연결 오류: SSLError"
     }
   ],
   "updated": 0,
-  "checked": 50,
+  "checked": 60,
   "total": 186,
-  "checked_at": "2026-12-25T06:18:28.244889+00:00",
+  "checked_at": "2026-12-25T06:19:10.540446+00:00",
   "verified_dates": 184,
   "verified_kci_id": 186
 }

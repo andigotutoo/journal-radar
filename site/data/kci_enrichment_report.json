@@ -100,7 +100,17 @@
     "kci-0097",
     "kci-0098",
     "kci-0099",
-    "kci-0100"
+    "kci-0100",
+    "kci-0101",
+    "kci-0102",
+    "kci-0103",
+    "kci-0104",
+    "kci-0105",
+    "kci-0106",
+    "kci-0107",
+    "kci-0108",
+    "kci-0109",
+    "kci-0110"
   ],
   "unresolved": [
     {
@@ -406,12 +416,40 @@
     {
       "name": "특수교육연구",
       "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "Multicultural Education Review",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "과학교육연구지",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "교사교육연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "특수교육논집",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "한국교육문제연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "외국어교육연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "현장과학교육",
+      "reason": "KCI 연결 오류: SSLError"
     }
   ],
   "updated": 0,
-  "checked": 100,
+  "checked": 110,
   "total": 186,
-  "checked_at": "2026-12-25T06:21:12.915762+00:00",
+  "checked_at": "2026-12-25T06:21:28.811947+00:00",
   "verified_dates": 184,
   "verified_kci_id": 186
 }

@@ -130,7 +130,17 @@
     "kci-0127",
     "kci-0128",
     "kci-0129",
-    "kci-0130"
+    "kci-0130",
+    "kci-0131",
+    "kci-0132",
+    "kci-0133",
+    "kci-0134",
+    "kci-0135",
+    "kci-0136",
+    "kci-0137",
+    "kci-0138",
+    "kci-0139",
+    "kci-0140"
   ],
   "unresolved": [
     {
@@ -528,12 +538,24 @@
     {
       "name": "수학교육학연구",
       "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "과학영재교육",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "구성주의유아교육연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "고등교육",
+      "reason": "KCI 연결 오류: SSLError"
     }
   ],
   "updated": 0,
-  "checked": 130,
+  "checked": 140,
   "total": 186,
-  "checked_at": "2026-12-25T06:22:06.329176+00:00",
+  "checked_at": "2026-12-26T06:05:29.041093+00:00",
   "verified_dates": 184,
   "verified_kci_id": 186
 }

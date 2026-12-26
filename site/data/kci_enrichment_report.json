@@ -150,7 +150,17 @@
     "kci-0147",
     "kci-0148",
     "kci-0149",
-    "kci-0150"
+    "kci-0150",
+    "kci-0151",
+    "kci-0152",
+    "kci-0153",
+    "kci-0154",
+    "kci-0155",
+    "kci-0156",
+    "kci-0157",
+    "kci-0158",
+    "kci-0159",
+    "kci-0160"
   ],
   "unresolved": [
     {
@@ -588,12 +598,48 @@
     {
       "name": "교육심리연구",
       "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "한국일본교육학연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "Asia Pacific Education Review",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "윤리교육연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "시민교육연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "비교교육연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "아동교육",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "한국실과교육학회지",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "초등도덕교육",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "영재교육연구",
+      "reason": "KCI 연결 오류: SSLError"
     }
   ],
   "updated": 0,
-  "checked": 150,
+  "checked": 160,
   "total": 186,
-  "checked_at": "2026-12-26T06:05:37.856146+00:00",
+  "checked_at": "2026-12-26T06:05:44.710606+00:00",
   "verified_dates": 184,
   "verified_kci_id": 186
 }

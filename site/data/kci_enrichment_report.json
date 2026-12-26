@@ -140,7 +140,17 @@
     "kci-0137",
     "kci-0138",
     "kci-0139",
-    "kci-0140"
+    "kci-0140",
+    "kci-0141",
+    "kci-0142",
+    "kci-0143",
+    "kci-0144",
+    "kci-0145",
+    "kci-0146",
+    "kci-0147",
+    "kci-0148",
+    "kci-0149",
+    "kci-0150"
   ],
   "unresolved": [
     {
@@ -550,12 +560,40 @@
     {
       "name": "고등교육",
       "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "유아교육연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "환경교육",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "사회과교육",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "교육과정평가연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "교육연구논총",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "한국어 교육 연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "교육심리연구",
+      "reason": "KCI 연결 오류: SSLError"
     }
   ],
   "updated": 0,
-  "checked": 140,
+  "checked": 150,
   "total": 186,
-  "checked_at": "2026-12-26T06:05:29.041093+00:00",
+  "checked_at": "2026-12-26T06:05:37.856146+00:00",
   "verified_dates": 184,
   "verified_kci_id": 186
 }

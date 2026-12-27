@@ -160,7 +160,17 @@
     "kci-0157",
     "kci-0158",
     "kci-0159",
-    "kci-0160"
+    "kci-0160",
+    "kci-0161",
+    "kci-0162",
+    "kci-0163",
+    "kci-0164",
+    "kci-0165",
+    "kci-0166",
+    "kci-0167",
+    "kci-0168",
+    "kci-0169",
+    "kci-0170"
   ],
   "unresolved": [
     {
@@ -634,12 +644,44 @@
     {
       "name": "영재교육연구",
       "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "수학교육",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "학교수학",
+      "reason": "KCI 연결 오류: ReadTimeout"
+    },
+    {
+      "name": "시각장애연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "교육인류학연구",
+      "reason": "KCI 연결 오류: ReadTimeout"
+    },
+    {
+      "name": "지방교육경영",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "어린이문학교육연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "육아지원연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "법교육연구",
+      "reason": "KCI 연결 오류: SSLError"
     }
   ],
   "updated": 0,
-  "checked": 160,
+  "checked": 170,
   "total": 186,
-  "checked_at": "2026-12-26T06:05:44.710606+00:00",
+  "checked_at": "2026-12-27T05:55:28.964542+00:00",
   "verified_dates": 184,
   "verified_kci_id": 186
 }

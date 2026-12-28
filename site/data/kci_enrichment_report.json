@@ -1,5 +1,5 @@
 {
-  "in_progress": true,
+  "in_progress": false,
   "done_ids": [
     "jet",
     "kaeim",
@@ -180,7 +180,13 @@
     "kci-0177",
     "kci-0178",
     "kci-0179",
-    "kci-0180"
+    "kci-0180",
+    "kci-0181",
+    "kci-0182",
+    "kci-0183",
+    "kci-0184",
+    "kci-0185",
+    "kci-0186"
   ],
   "unresolved": [
     {
@@ -702,12 +708,32 @@
     {
       "name": "사회과수업연구",
       "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "취업진로연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "직업과 자격 연구",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "교육비평",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "아동부모학회지",
+      "reason": "KCI 연결 오류: SSLError"
+    },
+    {
+      "name": "도덕교육연구",
+      "reason": "KCI 연결 오류: SSLError"
     }
   ],
   "updated": 0,
-  "checked": 180,
+  "checked": 186,
   "total": 186,
-  "checked_at": "2026-12-28T06:50:46.144412+00:00",
+  "checked_at": "2026-12-28T06:50:53.757231+00:00",
   "verified_dates": 184,
   "verified_kci_id": 186
 }

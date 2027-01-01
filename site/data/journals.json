@@ -3968,7 +3968,6 @@
     "site_url": "",
     "frequency": "연3회",
     "publication_schedule": [
-      "04-30",
       "08-31",
       "12-31"
     ],
@@ -3977,12 +3976,13 @@
     "language": "한국어",
     "first_publication": "1974",
     "kci_detail_status": "verified",
-    "publication_schedule_status": "published_rule",
+    "publication_schedule_status": "partial_rule",
     "submission_deadline_rules": [],
     "submission_deadline_status": "unknown",
     "kci_lookup_url": "https://www.kci.go.kr/kciportal/po/search/poSereSearch.kci",
     "kci_sere_id": "000419",
-    "publication_schedule_source": "https://www.kedi.re.kr/khome/main/journal/infoThesisGuide.do"
+    "publication_schedule_source": "https://www.kci.go.kr/kciportal/ci/seriesSearch/ciSereInfoView.kci?sereSearBean.insiId=INS000002606&sereSearBean.sereId=000419",
+    "publication_schedule_note": "KCI 발행 간기에 존재하지 않거나 중복된 날짜 표기: 04월 31일, 08월 31일, 12월 31일"
   },
   {
     "id": "kci-0125",

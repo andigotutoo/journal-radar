@@ -140,7 +140,17 @@
     "kci-0137",
     "kci-0138",
     "kci-0139",
-    "kci-0140"
+    "kci-0140",
+    "kci-0141",
+    "kci-0142",
+    "kci-0143",
+    "kci-0144",
+    "kci-0145",
+    "kci-0146",
+    "kci-0147",
+    "kci-0148",
+    "kci-0149",
+    "kci-0150"
   ],
   "unresolved": [
     {
@@ -158,12 +168,16 @@
     {
       "name": "한국교육",
       "reason": "KCI 발행 간기에 존재하지 않거나 중복된 날짜 표기: 04월 31일, 08월 31일, 12월 31일"
+    },
+    {
+      "name": "환경교육",
+      "reason": "KCI 연결 오류: ReadTimeout"
     }
   ],
   "updated": 0,
-  "checked": 140,
+  "checked": 150,
   "total": 186,
-  "checked_at": "2027-01-02T06:45:47.566962+00:00",
+  "checked_at": "2027-01-02T06:46:36.401286+00:00",
   "verified_dates": 183,
   "verified_kci_id": 186
 }

@@ -60,7 +60,17 @@
     "kci-0057",
     "kci-0058",
     "kci-0059",
-    "kci-0060"
+    "kci-0060",
+    "kci-0061",
+    "kci-0062",
+    "kci-0063",
+    "kci-0064",
+    "kci-0065",
+    "kci-0066",
+    "kci-0067",
+    "kci-0068",
+    "kci-0069",
+    "kci-0070"
   ],
   "unresolved": [
     {
@@ -73,9 +83,9 @@
     }
   ],
   "updated": 0,
-  "checked": 60,
+  "checked": 70,
   "total": 186,
-  "checked_at": "2027-01-02T06:40:46.267280+00:00",
+  "checked_at": "2027-01-02T06:41:16.246971+00:00",
   "verified_dates": 183,
   "verified_kci_id": 186
 }

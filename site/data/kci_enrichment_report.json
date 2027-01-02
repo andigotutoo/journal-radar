@@ -150,7 +150,17 @@
     "kci-0147",
     "kci-0148",
     "kci-0149",
-    "kci-0150"
+    "kci-0150",
+    "kci-0151",
+    "kci-0152",
+    "kci-0153",
+    "kci-0154",
+    "kci-0155",
+    "kci-0156",
+    "kci-0157",
+    "kci-0158",
+    "kci-0159",
+    "kci-0160"
   ],
   "unresolved": [
     {
@@ -172,12 +182,16 @@
     {
       "name": "환경교육",
       "reason": "KCI 연결 오류: ReadTimeout"
+    },
+    {
+      "name": "Asia Pacific Education Review",
+      "reason": "KCI 연결 오류: ReadTimeout"
     }
   ],
   "updated": 0,
-  "checked": 150,
+  "checked": 160,
   "total": 186,
-  "checked_at": "2027-01-02T06:46:36.401286+00:00",
+  "checked_at": "2027-01-02T06:47:39.483083+00:00",
   "verified_dates": 183,
   "verified_kci_id": 186
 }
